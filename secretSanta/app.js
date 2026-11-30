@@ -71,16 +71,16 @@ for (let i = 0; i < decodedPairs.length; i += 2) {
 }
 
 // make new encode pairs, right click on console and right click copy pasta OBJECT
-const pairsS = makeSecretSanta(poolRestriction);
-const data = new TextEncoder().encode(pairsS);
-console.log(Array.from(data));
+// const pairsS = makeSecretSanta(poolRestriction);
+// const data = new TextEncoder().encode(pairsS);
+// console.log(Array.from(data));
 
-// pairs.forEach(pair => {
-//     console.log(`${pair[0]} -> ${pair[1]}`);
-// });
+// // pairs.forEach(pair => {
+// //     console.log(`${pair[0]} -> ${pair[1]}`);
+// // });
 
-console.log('pairs.js UPDATED!');
-console.log('-------------------------------------');
+// console.log('pairs.js UPDATED!');
+// console.log('-------------------------------------');
 
 vardas.addEventListener('keydown', e => {
     if (e.key === "Enter") {
@@ -98,7 +98,6 @@ btn.addEventListener('click', e => {
             result.innerHTML = "Tokia varda niera!";
         }
     });
-
 
     if (localStorage.getItem('santa').includes(ivestis) || JSON.parse(localStorage.getItem('santa')) == null) {
         pairs.forEach(pair => {
@@ -154,7 +153,7 @@ let dr = 0.5;
 let angle = 0;
 function spin() {
     const img = document.getElementById("image");
-    angle += dr;    
+    angle += dr;
     img.style.rotate = `${angle}deg`;
     requestAnimationFrame(spin);
     if (angle === 360) {
